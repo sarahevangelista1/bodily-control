@@ -1,0 +1,23 @@
+# Bodily run recipe
+#
+# This is the only file a scientist edits to run a different experiment.
+# Chamber A breathes, chamber B sits still, everything else is identical.
+
+run_name: short_test_01
+duration_hours: 6
+temperature_c: 37
+
+chamber_A:
+  strain: {amplitude_pct: 10, cycles_per_min: 15}
+  flow_ul_per_min: 50
+  dosing: {at_hours: [24], ml: 0.5, pump_ul_per_s: 100}
+
+chamber_B:
+  strain: none
+  flow_ul_per_min: 50
+  dosing: {at_hours: [24], ml: 0.5, pump_ul_per_s: 100}
+
+imaging:
+  every_minutes: 10
+
+sample_seconds: 60

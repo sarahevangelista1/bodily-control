@@ -1,6 +1,6 @@
-# Bodily — control software
+# Breathing Biofilms — control software
 
-Bodily is a two-chamber benchtop platform for growing bacterial biofilms under
+Breathing Biofilms AKA - Bodily (Previous name) is a two-chamber benchtop platform for growing bacterial biofilms under
 body-like conditions, built so that **mechanical strain becomes a dial you can
 turn on a living biofilm** while the biofilm is read without being destroyed.
 Two matched chambers run side by side: one breathes, one sits still, everything
